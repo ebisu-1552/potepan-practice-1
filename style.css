@@ -68,7 +68,6 @@ li:hover {
   text-decoration: none;
   border-radius: 50px;
   padding: 20px 90px;
-  font-weight: bold;
   transition: opacity 0.2s;
 }
 
@@ -117,6 +116,8 @@ img.lazy {
 img {
     border: 0;
     vertical-align: middle;
+    max-width: 100%;
+    height: auto;
 }
 body {
     margin: 0;
@@ -142,3 +143,43 @@ body {
     right: 0;
     bottom: 70px;
 }
+
+@media (max-width: 768px) {
+header {
+height: 60px;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  margin-top: 60px;
+}
+h1 {
+font-size: 20px;
+margin-bottom: 25px;
+}
+.number {
+  position: absolute;
+  left: auto;
+  top: 50%;
+  right: 12%;
+  width: 75px;
+  height: 75px;
+  font-size: 10px;
+  padding: 10px;
+}
+.hero-text {
+  top: 50%;
+left: 5%;
+}
+  .large-text {
+    font-size: 20px;
+    bottom: 5%;
+  }
+  nav {
+  display: none;
+}
+.header-button {
+  display: none;
+}
+}
+
